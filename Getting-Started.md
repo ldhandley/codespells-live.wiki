@@ -19,3 +19,15 @@
 * Press "Play" for your game. In the Javascript Console type:
 GWorld.GetAllActorsOfClass(Root.ResolveClass('CubeSpawner')).OutActors[0].SpawnCube(). If your CubeSpawner spawns a Cube, we're doing good!
 * Package this project: File -> Package -> Windows
+
+# Setting Up a Racket File
+* The first time you open Racket, you may need to set the language in the bottom left of the IDE to Racket.
+* Paste 
+```
+#lang at-exp racket
+(require unreal)
+
+(unreal-eval-js @unreal-value{
+GWorld.GetAllActorsOfClass(Root.ResolveClass('CubeSpawner')).OutActors[0].SpawnCube()
+})
+```
