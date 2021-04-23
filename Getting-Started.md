@@ -18,11 +18,11 @@
 * Add the contents of the downloaded Scripts folder to the Scripts folder inside of your Unreal project.
 * Press "Play" for your game. In the Javascript Console type:
 GWorld.GetAllActorsOfClass(Root.ResolveClass('CubeSpawner')).OutActors[0].SpawnCube(). If your CubeSpawner spawns a Cube, we're doing good!
-* Package this project: File -> Package -> Windows
+* Package this project: File -> Package -> Windows. Choose a location for your Built game.
 
 # Setting Up a Racket File
 * The first time you open Racket, you may need to set the language in the bottom left of the IDE to Racket.
-* Paste 
+* Paste the following into Racket:
 ```
 #lang at-exp racket
 (require unreal)
@@ -31,3 +31,4 @@ GWorld.GetAllActorsOfClass(Root.ResolveClass('CubeSpawner')).OutActors[0].SpawnC
 GWorld.GetAllActorsOfClass(Root.ResolveClass('CubeSpawner')).OutActors[0].SpawnCube()
 })
 ```
+* Save this file in the same directory as the Unreal build. 
